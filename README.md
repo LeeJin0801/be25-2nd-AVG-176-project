@@ -4,10 +4,14 @@
 <img width="1435" height="690" alt="스크린샷 2026-04-16 시간: 16 07 39" src="https://github.com/user-attachments/assets/55df618a-f32d-4422-a822-97d0d49c901c" />
 
 ## 👥 팀원 소개
+<div align="center">
 
-| 민정기 (팀장) | 김지연 (기획, 로그인) | 이진(가공, 프론트엔드) | 이용호(배송,결제) | 현재진(배송,결제)|
+| 민정기<br>(팀장) | 김지연<br>(기획, 로그인) | 이진<br>(가공, 등록) | 이용호<br>(배송, 결제) | 현재진<br>(배송, 결제)|
 | --- | --- | --- | --- | --- |
-|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c5f9b4e1-5ff7-474c-8b7a-cb24c0aa5dff" /> |<img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/aa34b18a-3661-48e3-87e1-4f59fe0cb204" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/3a124a8c-f725-4d31-808a-c848257d795b" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a8fe86da-a741-4b58-85ef-a4fbb1a4777f" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7de0301e-afde-451a-8d10-8fa55c7ddf30" />|
+|<img width="100" height="100" alt="스크린샷 2026-07-23 오전 10 48 01" src="https://github.com/user-attachments/assets/c582ff58-2ca6-49a1-a1f1-6e0fa62a607e" />|<img width="100" height="100" alt="스크린샷 2026-07-23 오전 10 49 12" src="https://github.com/user-attachments/assets/3d397f36-aff2-409b-a769-d728239b5a77" />|<img width="100" height="100" alt="스크린샷 2026-07-23 오전 10 51 35" src="https://github.com/user-attachments/assets/1a0f256e-425b-4773-a32c-2a667f48e9fb" />|<img width="100" height="100" alt="스크린샷 2026-07-23 오전 10 50 11" src="https://github.com/user-attachments/assets/ba3ad285-9575-4807-b913-4ea2e2688312" />|<img width="100" height="100" alt="스크린샷 2026-07-23 오전 10 46 37" src="https://github.com/user-attachments/assets/833f165c-725b-4bc3-b561-bb3855a4133a" />|
+
+</div>
+
 
 ---
 
